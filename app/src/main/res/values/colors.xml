@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sw_orange">#E86C24</color>
+    <color name="sw_orange_dark">#C85614</color>
+    <color name="sw_grey">#8E8883</color>
+    <color name="white">#FFFFFF</color>
+    <color name="bg_light">#FAFAFA</color>
+</resources>

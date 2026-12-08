@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SolidWorks" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/sw_orange</item>
+        <item name="colorPrimaryVariant">@color/sw_orange_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:statusBarColor">@color/sw_orange</item>
+    </style>
+</resources>
